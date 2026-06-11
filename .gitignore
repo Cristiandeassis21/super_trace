@@ -1,0 +1,12 @@
+# PyInstaller e Binários
+build/
+dist/
+*.manifest
+*.spec
+
+# Logs de teste locais
+log_chamado.txt
+
+# Arquivos do ambiente virtual (se usar)
+venv/
+.venv/
