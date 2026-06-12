@@ -52,14 +52,14 @@ O arquivo gerado segue a seguinte estrutura:
 ============================================================
 HISTORICO DE ATENDIMENTO - DIAGNOSTICO DE REDE AVANCADO
 DATA/HORA DO TESTE: 11/06/2026 12:45:35
-IP DE ORIGEM: 170.231.108.250
-ASN DE ORIGEM: AS265053 SYS3 TELECOM
-OPERADORA ORIGEM: SYS3 TELECOM
+IP DE ORIGEM: [NUMERAÇÃO DE IP]
+ASN DE ORIGEM: [NUMERAÇÃO DE ASN]
+OPERADORA ORIGEM: [NOME DA OPERADORA]
 DESTINO DO TESTE: WWW.INSTAGRAM.COM
 ============================================================
 PASSO 1: RASTREAMENTO DE ROTA (SALTOS DETALHADOS):
-SALTO 01 | IP: 192.168.1.1     | ASN: N/A                  | EMPRESA: REDE INTERNA / CGNAT          | LOCAL: LOCAL
-SALTO 02 | IP: 170.231.108.1   | ASN: AS265053             | EMPRESA: SYS3 TELECOM                  | LOCAL: JOAO PESSOA, BRAZIL
+SALTO 01 | IP: [IP]     | ASN: N/A                  | EMPRESA: REDE INTERNA / CGNAT          | LOCAL: LOCAL
+SALTO 02 | IP: [IP]   | ASN: [ASN]             | EMPRESA: [EMPRESA]                  | LOCAL: [CIDADE, PAÍS]
 ...
 ============================================================
 PASSO 2: TESTE DE ESTABILIDADE E LATENCIA (PING):
